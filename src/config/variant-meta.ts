@@ -150,4 +150,21 @@ export const VARIANT_META: { full: VariantMeta; [k: string]: VariantMeta } = {
       'Country energy exposure drill-down',
     ],
   },
+  brussels: {
+    title: 'Brussels Monitor - Faits divers à Bruxelles',
+    description: 'Tableau de bord des faits divers à Bruxelles : incidents, accidents, interventions de secours et informations locales, en temps réel.',
+    keywords: 'Bruxelles, Brussels, faits divers, incidents, accidents, police, pompiers, secours, Bruxelles-Capitale, actualités locales, Anderlecht, Molenbeek, Schaerbeek, Ixelles, Saint-Gilles',
+    url: 'https://brussels.worldmonitor.app/dashboard',
+    siteName: 'Brussels Monitor',
+    shortName: 'BrusselsMonitor',
+    subject: 'Faits divers et actualités locales à Bruxelles',
+    classification: 'Dashboard local, Faits divers, Actualités urbaines',
+    categories: ['news'],
+    features: [
+      'Faits divers bruxellois en temps réel',
+      'Carte des incidents par commune',
+      'Interventions de secours',
+      'Filtrage par commune de la Région bruxelloise',
+    ],
+  },
 };
